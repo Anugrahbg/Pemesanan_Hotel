@@ -1,0 +1,7 @@
+@host = http://localhost:5002
+
+### Daftar pembayaran
+GET {{host}}/api/pembayaran
+
+### Health check
+GET {{host}}/health

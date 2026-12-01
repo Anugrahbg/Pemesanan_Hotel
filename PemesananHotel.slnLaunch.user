@@ -1,0 +1,9 @@
+[
+  {
+    "Name": "Pemesanan + Pembayaran",
+    "Projects": [
+      { "Path": "src\\Hotel.LayananPemesanan\\Hotel.LayananPemesanan.csproj", "Action": "Start" },
+      { "Path": "src\\Hotel.LayananPembayaran\\Hotel.LayananPembayaran.csproj", "Action": "Start" }
+    ]
+  }
+]
