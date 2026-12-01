@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Sistem Pemesanan Kamar Hotel (UTS Sistem Terdistribusi)
 
 Studi kasus no. 8: **Sistem Pemesanan Kamar Hotel**. ASP.NET Core Web API (.NET 8) + Entity Framework Core + SQL Server LocalDB + Swagger.
@@ -68,3 +69,22 @@ Arsitektur: **Microservices** (2 layanan) dengan komunikasi **REST API + JSON**;
 =======
 # PemesananHotel
 >>>>>>> 21b7d54c8691555d35ab6f8950969b9f474ce205
+=======
+# PemesananHotel
+
+Aplikasi pemesanan hotel berbasis ASP.NET Core
+dengan arsitektur Microservices.
+
+## Services
+- Hotel.LayananPemesanan
+- Hotel.LayananPembayaran
+- Hotel.ApiGateway
+
+## Teknologi
+- C#
+- ASP.NET Core
+- Entity Framework Core
+- SQL Server
+- REST API
+- Swagger
+>>>>>>> cb7d637f3becbf3b2d9af05baef68a69ace12631
