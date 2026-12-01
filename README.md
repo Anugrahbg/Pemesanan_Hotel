@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistem Pemesanan Kamar Hotel (UTS Sistem Terdistribusi)
 
 Studi kasus no. 8: **Sistem Pemesanan Kamar Hotel**. ASP.NET Core Web API (.NET 8) + Entity Framework Core + SQL Server LocalDB + Swagger.
@@ -64,3 +65,6 @@ Arsitektur: **Microservices** (2 layanan) dengan komunikasi **REST API + JSON**;
 2. `dotnet run --project tests/Hotel.UjiBeban -- keduanya 20`
    Untuk dua instance: `dotnet run --project tests/Hotel.UjiBeban -- aman 30 http://localhost:5001,http://localhost:5003`
 3. Hasil yang diharapkan: mode `tidak-aman` menghasilkan banyak HTTP 201 dan `jumlahDoubleBooking` > 0; mode `aman` hanya 1 HTTP 201, sisanya 409, `jumlahDoubleBooking` = 0.
+=======
+# PemesananHotel
+>>>>>>> 21b7d54c8691555d35ab6f8950969b9f474ce205
