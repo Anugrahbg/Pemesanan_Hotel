@@ -1,0 +1,31 @@
+@host = http://localhost:5001
+
+### Daftar kamar
+GET {{host}}/api/kamar
+
+### Kamar tersedia
+GET {{host}}/api/kamar/available?tanggalCheckIn=2026-12-20&tanggalCheckOut=2026-12-22
+
+### Buat pemesanan (safe)
+POST {{host}}/api/pemesanan
+Content-Type: application/json
+
+{
+  "kamarId": 1,
+  "namaTamu": "Zhafran",
+  "emailTamu": "zhafran@example.com",
+  "tanggalCheckIn": "2026-12-20",
+  "tanggalCheckOut": "2026-12-22"
+}
+
+### Bayar pemesanan (ganti KODE)
+POST {{host}}/api/pemesanan/KODE/pay
+Content-Type: application/json
+
+{ "metodePembayaran": "QRIS" }
+
+### Batalkan pemesanan (ganti KODE)
+POST {{host}}/api/pemesanan/KODE/cancel
+
+### Cek konflik double booking
+GET {{host}}/api/admin/conflicts

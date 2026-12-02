@@ -1,9 +1,15 @@
 [
   {
-    "Name": "Pemesanan + Pembayaran",
+    "Name": "New Profile",
     "Projects": [
-      { "Path": "src\\Hotel.LayananPemesanan\\Hotel.LayananPemesanan.csproj", "Action": "Start" },
-      { "Path": "src\\Hotel.LayananPembayaran\\Hotel.LayananPembayaran.csproj", "Action": "Start" }
+      {
+        "Path": "src\\Hotel.PemesananService\\Hotel.PemesananService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Hotel.PembayaranService\\Hotel.PembayaranService.csproj",
+        "Action": "Start"
+      }
     ]
   }
 ]
