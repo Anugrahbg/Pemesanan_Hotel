@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="src/Hotel.LayananPemesanan/Hotel.LayananPemesanan.csproj" />
-  <Project Path="src/Hotel.LayananPembayaran/Hotel.LayananPembayaran.csproj" />
-  <Project Path="tests/Hotel.UjiBeban/Hotel.UjiBeban.csproj" />
+  <Project Path="src/Hotel.PemesananService/Hotel.PemesananService.csproj" />
+  <Project Path="src/Hotel.PembayaranService/Hotel.PembayaranService.csproj" />
+  <Project Path="tests/Hotel.LoadTest/Hotel.LoadTest.csproj" />
 </Solution>
